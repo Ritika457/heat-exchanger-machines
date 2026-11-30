@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heat Exchanger Machines</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin: 0; background: #edf3f4; color: #162e36; font: 1rem/1.5 system-ui, sans-serif }
+  main { max-width: 54rem; margin: 3rem auto; padding: 0 1rem }
+  h1 { margin-bottom: .2rem }
+  header p, #summary { color: #415962 }
+  section { background: white; border: 1px solid #cadadd; border-radius: 1rem; padding: 1.4rem }
+  h2 { margin-top: 0 }
+  #trend { position: relative }
+  .chart-svg { display: block; width: 100% }
+  .chart-gridline, .chart-guide { stroke: #d1dce0 }
+  .chart-tick, .chart-axis-label, .chart-marker-label { font-size: 13px; fill: #415962 }
+  .chart-marker, .chart-level { stroke-dasharray: 4 4 }
+  .chart-swatch { display: inline-block; width: .65rem; height: .65rem; margin-right: .4rem; border-radius: 50% }
+  .chart-tooltip { position: absolute; background: #162e36; color: white; padding: .4rem .7rem; border-radius: .35rem; pointer-events: none }
+</style>
+<main>
+  <header>
+    <h1>Heat Exchanger Machines</h1>
+    <p>Track heat-transfer performance over 30 days of synthetic operation.</p>
+  </header>
+  <section>
+    <h2>Overall heat-transfer coefficient</h2>
+    <div id="trend" aria-label="Synthetic performance trend"></div>
+    <p id="summary"></p>
+  </section>
+</main>
+<script src="charts.js"></script>
+<script src="dashboard.js"></script>
+</html>
